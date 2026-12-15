@@ -7,7 +7,7 @@ var I18N = {
     "k5": "Fonctionnalités",
     "k6": "<li><strong>Pipeline RAG :</strong> extraction des PDF → prétraitement et nettoyage → chunking → embeddings → clustering (K-Means) → classification des requêtes → indexation vectorielle (FAISS) et recherche par mots-clés → retrieval hybride → reranking (Cross-Encoder) → génération (LLM) → citation des sources</li><li>Sélection dynamique du modèle LLM : LLaMA 3.3 70B, LLaMA 3.1 8B, Qwen, Mixtral, GPT</li>",
     "k7": "Technologies",
-    "k8": "Assistant intelligent d’analyse des données RH basé sur le RAG et le Machine Learning – DXC",
+    "k8": "Assistant intelligent d’analyse des données RH basé sur le RAG et le Machine Learning – DXC", 
     "k9": "IA / ML",
     "k10": "Assistant RH : chatbot RAG, dashboard de KPIs et prédiction du risque de départ (Random Forest).",
     "k11": "Assistant intelligent dédié à l'analyse des données RH, combinant IA générative (RAG) et Machine Learning. L'application permet d'interroger des données RH et des documents PDF en langage naturel, de visualiser des indicateurs clés à travers un tableau de bord interactif et de prédire le risque d'attrition des employés grâce à l'algorithme Random Forest.",
